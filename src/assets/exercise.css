@@ -1,0 +1,107 @@
+.app-container {
+  width: 100%;
+}
+
+.app-container > h1 {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.dashboard-wrapper {
+  /* 과제 화면의 내용이 너무 넓어지지 않도록 폭을 정하고 가운데 배치한다. */
+  width: 600px;
+  max-width: 100%;
+  margin: 30px auto 0;
+}
+
+.search-box,
+.list-box {
+  margin-bottom: 20px;
+  padding: 20px;
+  background-color: #f4f4f4;
+  border-radius: 8px;
+}
+
+.search-box h3,
+.list-box h3 {
+  margin-top: 0;
+  color: #333;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.search-box p {
+  margin-bottom: 0;
+}
+
+.weather-card {
+  /* 상세보기 버튼의 absolute 위치 기준이 각 카드가 되도록 설정한다. */
+  position: relative;
+  margin-top: 12px;
+  padding: 18px;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.weather-card:hover {
+  border-color: #42b883;
+}
+
+.weather-card h4 {
+  margin: 0 0 8px;
+  color: #222;
+}
+
+.weather-card p {
+  margin: 0 0 12px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 4px 9px;
+  color: white;
+  border-radius: 12px;
+  font-size: 13px;
+}
+
+.hot {
+  background-color: #e74c3c;
+}
+
+.cool {
+  background-color: #3498db;
+}
+
+.btn-detail {
+  /* 버튼을 각 날씨 카드의 오른쪽 위에 고정한다. */
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  padding: 7px 11px;
+  color: white;
+  background-color: #555;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-detail:hover {
+  background-color: #333;
+}
+
+.status-bar {
+  padding: 14px;
+  color: white;
+  background-color: #42b883;
+  border-radius: 6px;
+  text-align: center;
+  font-weight: bold;
+}
