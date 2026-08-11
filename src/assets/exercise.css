@@ -2,6 +2,10 @@
   width: 100%;
 }
 
+.app-container + .app-container {
+  margin-top: 70px;
+}
+
 .app-container > h1 {
   text-align: center;
   margin-bottom: 16px;
@@ -104,4 +108,58 @@
   border-radius: 6px;
   text-align: center;
   font-weight: bold;
+}
+
+/* 과제 2는 검색 기능이 추가된 화면임을 색상으로 구분했다. */
+.composition-container > h1 {
+  color: #246b5d;
+}
+
+.composition-dashboard .search-box {
+  border-top: 4px solid #2f8f7b;
+}
+
+.search-input-row {
+  display: flex;
+  gap: 8px;
+}
+
+.search-input-row input {
+  flex: 1;
+}
+
+.btn-clear {
+  flex-shrink: 0;
+  padding: 0 14px;
+  color: white;
+  background-color: #6c757d;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.btn-clear:hover {
+  background-color: #545b62;
+}
+
+.result-count {
+  color: #2f8f7b;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.empty-result {
+  margin-top: 12px;
+  padding: 24px 12px;
+  color: #c0392b;
+  background-color: #fff;
+  border: 1px dashed #e6a29a;
+  border-radius: 7px;
+  text-align: center;
+}
+
+.empty-result p {
+  margin: 6px 0 0;
+  color: #777;
+  font-size: 14px;
 }
