@@ -60,7 +60,9 @@ const clearSearch = () => {
         <button v-if="searchQuery" class="btn-clear" @click="clearSearch">초기화</button>
       </div>
 
-      <p>검색어: <strong>{{ searchQuery || '전체 도시' }}</strong></p>
+      <p>
+        검색어: <strong>{{ searchQuery || '전체 도시' }}</strong>
+      </p>
       <!-- 검색 결과 개수를 바로 알 수 있도록 직접 추가한 표시이다. -->
       <p class="result-count">현재 {{ filteredWeatherList.length }}개 도시가 검색되었습니다.</p>
     </section>
