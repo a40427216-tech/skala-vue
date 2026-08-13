@@ -28,11 +28,7 @@ const handleUpdateRequest = (newValue) => {
         :parent-data → 부모 데이터를 자식에게 Props로 전달
         @update-request → 자식이 발생시킨 이벤트를 부모가 받음
       -->
-      <PropsEmitsChild
-        :parent-data="message"
-        student-name="김진형"
-        @update-request="handleUpdateRequest"
-      />
+      <PropsEmitsChild :parent-data="message" student-name="김진형" @update-request="handleUpdateRequest" />
     </div>
   </div>
 </template>

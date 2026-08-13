@@ -29,9 +29,7 @@ const score = ref(85)
 
     <br />
 
-    <div v-if="score >= 90" style="color: green; font-weight: bold">
-      합격 등급: A 학점 (훌륭합니다!)
-    </div>
+    <div v-if="score >= 90" style="color: green; font-weight: bold">합격 등급: A 학점 (훌륭합니다!)</div>
 
     <div v-else-if="score >= 80" style="color: blue">합격 등급: B 학점 (양호합니다.)</div>
 

@@ -10,10 +10,7 @@ const router = useRouter()
       <div class="error-code">404</div>
       <h2>페이지를 찾을 수 없습니다.</h2>
       <p>요청하신 주소가 존재하지 않거나 아직 개발되지 않았습니다.</p>
-      <!-- 경로 문자열 대신 route 이름을 써서 URL 구조가 바뀌어도 호출부를 보호한다. -->
-      <button type="button" @click="router.push({ name: 'WeatherHome' })">
-        날씨 메인으로 이동
-      </button>
+      <button type="button" @click="router.push({ name: 'WeatherHome' })">날씨 메인으로 이동</button>
     </div>
   </div>
 </template>

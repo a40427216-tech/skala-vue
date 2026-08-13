@@ -18,9 +18,7 @@ const themeClass = ref('bg-dark')
 
     <h3>클래스 바인딩 (배열 형식)</h3>
 
-    <div :class="[themeClass, isWarning ? 'border-red' : 'border-gray']">
-      다중 클래스가 조립된 박스 구역입니다.
-    </div>
+    <div :class="[themeClass, isWarning ? 'border-red' : 'border-gray']">다중 클래스가 조립된 박스 구역입니다.</div>
   </div>
 </template>
 

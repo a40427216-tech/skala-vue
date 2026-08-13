@@ -26,5 +26,15 @@ export default defineConfig([
 
   ...pluginOxlint.buildFromOxlintConfigFile('.oxlintrc.json'),
 
+  {
+    name: 'app/custom-rules',
+    rules: {
+      eqeqeq: ['error', 'always'],
+      'no-unused-vars': 'warn',
+      'no-console': 'off',
+      'vue/multi-word-component-names': 'off',
+    },
+  },
+
   skipFormatting,
 ])

@@ -28,12 +28,7 @@ const manualMessage = ref('')
 
     <!-- :value로 값을 보여주고,
          @input으로 입력값을 다시 변수에 넣어서 양방향처럼 동작시킨다. -->
-    <input
-      type="text"
-      :value="manualMessage"
-      @input="(e) => (manualMessage = e.target.value)"
-      placeholder="직접 바인딩해 보기"
-    />
+    <input type="text" :value="manualMessage" @input="(e) => (manualMessage = e.target.value)" placeholder="직접 바인딩해 보기" />
 
     <p>
       직접 연결한 값:

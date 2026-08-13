@@ -36,10 +36,7 @@ const showStopMessage = () => {
     <h3>2) .stop 사용</h3>
 
     <!-- 부모 div에도 클릭 이벤트를 연결했다. -->
-    <div
-      @click="showParentMessage"
-      style="padding: 20px; background-color: #eeeeee; border: 1px solid #cccccc"
-    >
+    <div @click="showParentMessage" style="padding: 20px; background-color: #eeeeee; border: 1px solid #cccccc">
       <p>회색 부모 영역</p>
 
       <!-- 이 버튼은 클릭 이벤트가 부모까지 전달된다. -->
