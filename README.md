@@ -90,7 +90,7 @@ npm run build:production
 npm run deploy
 ```
 
-Pages 설정 후 사용할 주소: https://a40427216-tech.github.io/skala-vue/
+배포 주소: https://a40427216-tech.github.io/skala-vue/
 
 ### 코드 점검
 
